@@ -1,0 +1,77 @@
+{
+  "configVersion": 1,
+  "timestamp": 1778759160509,
+  "index": "/erp-portal-pwa/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/erp-portal-pwa/favicon.ico",
+        "/erp-portal-pwa/index.html",
+        "/erp-portal-pwa/main-QW43YGGE.js",
+        "/erp-portal-pwa/manifest.webmanifest",
+        "/erp-portal-pwa/styles-44KIUR66.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/erp-portal-pwa/icons/icon-128x128.png",
+        "/erp-portal-pwa/icons/icon-144x144.png",
+        "/erp-portal-pwa/icons/icon-152x152.png",
+        "/erp-portal-pwa/icons/icon-192x192.png",
+        "/erp-portal-pwa/icons/icon-384x384.png",
+        "/erp-portal-pwa/icons/icon-512x512.png",
+        "/erp-portal-pwa/icons/icon-72x72.png",
+        "/erp-portal-pwa/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/erp-portal-pwa/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/erp-portal-pwa/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/erp-portal-pwa/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/erp-portal-pwa/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/erp-portal-pwa/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/erp-portal-pwa/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/erp-portal-pwa/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/erp-portal-pwa/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/erp-portal-pwa/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/erp-portal-pwa/index.html": "642e837c596bedea4cf80376d0889ab9d82f40ab",
+    "/erp-portal-pwa/main-QW43YGGE.js": "f21af24c277c4d593c02a7cef583559220cd9add",
+    "/erp-portal-pwa/manifest.webmanifest": "dae96b3be64322a1ebd208e66f5397eafcfa74fe",
+    "/erp-portal-pwa/styles-44KIUR66.css": "0d32feb5f59b8c6dc78e3335cf79e748843551f8"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
