@@ -1,0 +1,45 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" routerLink="/">
+            <span class="brand-icon"><i class="fas fa-cube"></i></span>
+            Apex Global
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+                        <i class="fas fa-th-large nav-icon"></i>Portal
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/finance" routerLinkActive="active">
+                        <i class="fas fa-chart-line nav-icon"></i>Finance
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/sales" routerLinkActive="active">
+                        <i class="fas fa-dollar-sign nav-icon"></i>Sales
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/customers" routerLinkActive="active">
+                        <i class="fas fa-users nav-icon"></i>Customers
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/production" routerLinkActive="active">
+                        <i class="fas fa-industry nav-icon"></i>Production
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/supply-chain" routerLinkActive="active">
+                        <i class="fas fa-truck nav-icon"></i>Supply Chain
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

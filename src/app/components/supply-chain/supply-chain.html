@@ -1,0 +1,25 @@
+<div class="container" style="padding-top: 80px;">
+    <div class="page-header">
+        <span class="badge-dimension badge-supplychain">Supply Chain</span>
+        <h1><i class="fas fa-truck mr-2" style="color: var(--accent-cyan);"></i>Supply Chain Dashboard</h1>
+        <p class="subtitle">Supplier lead times, inventory monitoring, fulfillment metrics, shipping costs, and vendor scorecards.</p>
+    </div>
+    <div class="row kpi-row">
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-blue"><div class="kpi-label">Avg Lead Time</div><div class="kpi-value">{{ kpiLead }}</div><div class="kpi-change positive"><i class="fas fa-arrow-down mr-1"></i>1.2 days</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-green"><div class="kpi-label">On-Time Rate</div><div class="kpi-value">{{ kpiOnTime }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>2.3%</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-purple"><div class="kpi-label">Fulfillment Rate</div><div class="kpi-value">{{ kpiFulfill }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>1.8%</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-orange"><div class="kpi-label">Total Shipping</div><div class="kpi-value">{{ kpiShipping }}</div><div class="kpi-change negative"><i class="fas fa-arrow-down mr-1"></i>4.1%</div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Supplier Lead Times</div><div class="chart-subtitle">Average days from order to delivery</div><div class="chart-container"><canvas #leadTimeBarChart></canvas></div></div></div>
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Inventory Levels vs. Reorder Points</div><div class="chart-subtitle">Monthly aggregate inventory monitoring</div><div class="chart-container"><canvas #inventoryLineChart></canvas></div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-5 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Supplier Scorecard</div><div class="chart-subtitle">Multi-dimensional performance rating</div><div class="chart-container"><canvas #supplierRadarChart></canvas></div></div></div>
+        <div class="col-lg-7 mb-4 animate-in"><div class="chart-card"><div class="chart-title">On-Time Delivery vs. Defect Rate</div><div class="chart-subtitle">Each point = supplier monthly record</div><div class="chart-container"><canvas #deliveryScatterChart></canvas></div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-12 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Shipping Cost by Warehouse</div><div class="chart-subtitle">Annual distribution across facilities</div><div class="chart-container"><canvas #shippingPieChart></canvas></div></div></div>
+    </div>
+</div>
+<footer class="portal-footer"><div class="container"><p>&copy; 2025 Apex Global Industries. ERP Business Intelligence Portal.</p></div></footer>

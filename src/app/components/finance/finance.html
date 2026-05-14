@@ -1,0 +1,42 @@
+<div class="container" style="padding-top: 80px;">
+    <div class="page-header">
+        <span class="badge-dimension badge-finance">Finance & Accounting</span>
+        <h1><i class="fas fa-chart-line mr-2" style="color: var(--accent-blue);"></i>Finance Dashboard</h1>
+        <p class="subtitle">Revenue performance, expense analysis, balance sheet composition, and cash flow trends.</p>
+    </div>
+
+    <!-- KPI Row -->
+    <div class="row kpi-row">
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-blue"><div class="kpi-label">Annual Revenue</div><div class="kpi-value">{{ kpiRevenue }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>14.8%</div></div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-green"><div class="kpi-label">Net Income</div><div class="kpi-value">{{ kpiNetIncome }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>18.2%</div></div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-purple"><div class="kpi-label">Total Assets</div><div class="kpi-value">{{ kpiAssets }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>9.1%</div></div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-orange"><div class="kpi-label">Equity</div><div class="kpi-value">{{ kpiEquity }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>11.5%</div></div>
+        </div>
+    </div>
+
+    <!-- Charts Row 1 -->
+    <div class="row">
+        <div class="col-lg-8 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Revenue vs. Expenses</div><div class="chart-subtitle">Monthly trend over the fiscal year</div><div class="chart-container"><canvas #revenueExpenseChart></canvas></div></div></div>
+        <div class="col-lg-4 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Expense Breakdown</div><div class="chart-subtitle">By category</div><div class="chart-container"><canvas #expenseBreakdownChart></canvas></div></div></div>
+    </div>
+
+    <!-- Charts Row 2 -->
+    <div class="row">
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Net Income by Department</div><div class="chart-subtitle">Departmental profitability contribution</div><div class="chart-container"><canvas #deptIncomeChart></canvas></div></div></div>
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Balance Sheet Composition</div><div class="chart-subtitle">Assets, Liabilities & Equity by quarter</div><div class="chart-container"><canvas #balanceSheetChart></canvas></div></div></div>
+    </div>
+
+    <!-- Charts Row 3 -->
+    <div class="row">
+        <div class="col-lg-12 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Cash Flow Trend</div><div class="chart-subtitle">Operating Cash Flow vs. Capital Expenditure</div><div class="chart-container"><canvas #cashFlowChart></canvas></div></div></div>
+    </div>
+</div>
+
+<footer class="portal-footer"><div class="container"><p>&copy; 2025 Apex Global Industries. ERP Business Intelligence Portal.</p></div></footer>

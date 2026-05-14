@@ -1,0 +1,25 @@
+<div class="container" style="padding-top: 80px;">
+    <div class="page-header">
+        <span class="badge-dimension badge-production">Production</span>
+        <h1><i class="fas fa-industry mr-2" style="color: var(--accent-orange);"></i>Production Dashboard</h1>
+        <p class="subtitle">Output volumes, OEE trends, defect analysis, downtime breakdown, and cost composition.</p>
+    </div>
+    <div class="row kpi-row">
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-orange"><div class="kpi-label">Total Output</div><div class="kpi-value">{{ kpiOutput }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>9.4%</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-blue"><div class="kpi-label">Avg OEE</div><div class="kpi-value">{{ kpiOee }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>3.8%</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-green"><div class="kpi-label">Defect Rate</div><div class="kpi-value">{{ kpiDefect }}</div><div class="kpi-change positive"><i class="fas fa-arrow-down mr-1"></i>0.2%</div></div></div>
+        <div class="col-md-3 col-6 mb-3 animate-in"><div class="kpi-card accent-purple"><div class="kpi-label">Utilization</div><div class="kpi-value">{{ kpiUtil }}</div><div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>2.5%</div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-8 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Monthly Production Output</div><div class="chart-subtitle">Units produced by product line</div><div class="chart-container"><canvas #outputBarChart></canvas></div></div></div>
+        <div class="col-lg-4 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Downtime Causes</div><div class="chart-subtitle">Total hours by cause</div><div class="chart-container"><canvas #downtimeDoughnutChart></canvas></div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">OEE Trend</div><div class="chart-subtitle">Overall Equipment Effectiveness by product</div><div class="chart-container"><canvas #oeeLineChart></canvas></div></div></div>
+        <div class="col-lg-6 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Defect Rate vs. Production Volume</div><div class="chart-subtitle">Bubble size = scrap cost estimate</div><div class="chart-container"><canvas #defectBubbleChart></canvas></div></div></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-12 mb-4 animate-in"><div class="chart-card"><div class="chart-title">Labor Cost vs. Material Cost</div><div class="chart-subtitle">Quarterly cost composition by product</div><div class="chart-container"><canvas #costStackedChart></canvas></div></div></div>
+    </div>
+</div>
+<footer class="portal-footer"><div class="container"><p>&copy; 2025 Apex Global Industries. ERP Business Intelligence Portal.</p></div></footer>

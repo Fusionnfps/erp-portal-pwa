@@ -1,0 +1,96 @@
+<div class="container" style="padding-top: 80px;">
+    <section class="hero-section">
+        <h1>Enterprise <span class="gradient-text">Intelligence</span><br>Portal</h1>
+        <p class="hero-subtitle">
+            Real-time business intelligence across all departments. Monitor finance, track sales,
+            manage customer relationships, optimize production, and streamline your supply chain.
+        </p>
+        <div>
+            <span style="display:inline-block; padding: 0.5rem 1.5rem; background: var(--gradient-blue); border-radius: 8px; font-weight: 600; font-size: 0.9rem; color: #fff; box-shadow: var(--shadow-glow-blue);">
+                <i class="fas fa-chart-bar mr-2"></i>25 Interactive Visualizations
+            </span>
+        </div>
+    </section>
+
+    <!-- DEPARTMENT CARDS -->
+    <div class="row mb-5" id="deptCards">
+        <div class="col-lg col-md-6 mb-4 animate-in">
+            <a routerLink="/finance" class="dept-card card-finance" id="card-finance">
+                <div class="dept-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>Finance &amp; Accounting</h3>
+                <p>Revenue trends, expense breakdowns, balance sheet analysis, and cash flow monitoring.</p>
+                <span class="dept-arrow">Explore <i class="fas fa-arrow-right ml-1"></i></span>
+            </a>
+        </div>
+        <div class="col-lg col-md-6 mb-4 animate-in">
+            <a routerLink="/sales" class="dept-card card-sales" id="card-sales">
+                <div class="dept-icon"><i class="fas fa-dollar-sign"></i></div>
+                <h3>Sales</h3>
+                <p>Regional revenue, target tracking, product mix, and individual rep performance metrics.</p>
+                <span class="dept-arrow">Explore <i class="fas fa-arrow-right ml-1"></i></span>
+            </a>
+        </div>
+        <div class="col-lg col-md-6 mb-4 animate-in">
+            <a routerLink="/customers" class="dept-card card-customers" id="card-customers">
+                <div class="dept-icon"><i class="fas fa-users"></i></div>
+                <h3>Customer Relationships</h3>
+                <p>Satisfaction scores, NPS trends, churn analysis, support tickets, and lifetime value.</p>
+                <span class="dept-arrow">Explore <i class="fas fa-arrow-right ml-1"></i></span>
+            </a>
+        </div>
+        <div class="col-lg col-md-6 mb-4 animate-in">
+            <a routerLink="/production" class="dept-card card-production" id="card-production">
+                <div class="dept-icon"><i class="fas fa-industry"></i></div>
+                <h3>Production</h3>
+                <p>Output volume, OEE tracking, defect rates, downtime analysis, and cost breakdowns.</p>
+                <span class="dept-arrow">Explore <i class="fas fa-arrow-right ml-1"></i></span>
+            </a>
+        </div>
+        <div class="col-lg col-md-6 mb-4 animate-in">
+            <a routerLink="/supply-chain" class="dept-card card-supplychain" id="card-supplychain">
+                <div class="dept-icon"><i class="fas fa-truck"></i></div>
+                <h3>Supply Chain</h3>
+                <p>Supplier lead times, inventory tracking, fulfillment rates, and vendor scorecards.</p>
+                <span class="dept-arrow">Explore <i class="fas fa-arrow-right ml-1"></i></span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="row mb-5">
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-blue text-center">
+                <div class="kpi-label">Total Revenue (YTD)</div>
+                <div class="kpi-value">$62.6M</div>
+                <div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>12.4%</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-green text-center">
+                <div class="kpi-label">Deals Closed</div>
+                <div class="kpi-value">1,084</div>
+                <div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>8.2%</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-purple text-center">
+                <div class="kpi-label">Customer NPS</div>
+                <div class="kpi-value">58</div>
+                <div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>+6 pts</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3 animate-in">
+            <div class="kpi-card accent-orange text-center">
+                <div class="kpi-label">Avg OEE</div>
+                <div class="kpi-value">82.1%</div>
+                <div class="kpi-change positive"><i class="fas fa-arrow-up mr-1"></i>3.5%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="portal-footer">
+    <div class="container">
+        <p>&copy; 2025 Apex Global Industries. ERP Business Intelligence Portal.</p>
+    </div>
+</footer>
